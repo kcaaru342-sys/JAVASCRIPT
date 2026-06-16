@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My first Website</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        background: linear-gradient(135deg, #89ecfe, #549afb);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .card {
+        background: white;
+        padding: 40px;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        max-width: 400px;
+    }
+
+    h1 {
+        font-family: 'Courier New', Courier,Bold,monospace;
+        color: #000000;
+        margin-bottom: 15px;
+    }
+
+
+
+    p {
+        color: #004df5;
+        margin-bottom: 20px;
+        line-height: 1.5;
+    }
+
+    button {
+        background: #a7a2ff;
+        color: white;
+        border: none;
+        padding: 12px 24px;
+        border-radius: 25px;
+        cursor: pointer;
+        font-size: 16px;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #5e52ff;
+        transform: translateY(-2px);
+    }
+
+    #message {
+        margin-top: 20px;
+        color: #000002;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1> WELCOME!</h1>
+    <p>
+        This is a simple and beautiful website built with
+        HTML, CSS, and JavaScript.
+    </p>
+
+    <button onclick="showMessage()">
+        Click Me
+    </button>
+
+    <div id="message"></div>
+</div>
+
+<script>
+function showMessage() {
+    const messages = [
+        " Have a wonderful day!",
+        " Keep smiling!",
+        
+    ];
+
+    const randomMessage =
+        messages[Math.floor(Math.random() * messages.length)];
+
+    document.getElementById("message").textContent = randomMessage;
+}
+</script>
+
+</body>
+</html>
